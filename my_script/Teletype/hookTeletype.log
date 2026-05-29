@@ -1,0 +1,266 @@
+
+------------------------
+2024.12.17 16:11:39
+incoming_REQUEST
+Array
+(
+    [message] => Array
+        (
+            [id] => wsTzyhKGyFfuqLkWXhKtqZXaeekQoZ002fm6cDEK1owR17qsNMIO3kXYjHeVhlFv
+            [dialogId] => cnMA2sXwfCKYk9QOxjwj3G9YAATNcgm_PLaNl9W7SoDp1WlPB_zzF1dYpHU_5P8M
+            [sessionId] => ec43e07s-2SC1vDomtHzya3vbwB2cCkvaao_7xO0cmJiE4HRHTpagYrfnOdiOLop
+            [text] => Здравствуйте
+            [attachments] => Array
+                (
+                )
+
+            [operator] => 
+            [client] => Array
+                (
+                    [id] => QcnjCmeKfomk5UPtkbSZDO4YiIR_csY282lNjblBlSzlJPGu-MqbWyjm8Ems-lBa
+                    [name] => Фаддей
+                    [avatar] => https://teletype-prod.storage.yandexcloud.net/prod/files/images/cache/People/Person16193501/2876b11185-1_200x200.png?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=wCTtioYhWPqwTMdDfJ-t%2F20241217%2Fru-central1%2Fs3%2Faws4_request&X-Amz-Date=20241217T131139Z&X-Amz-SignedHeaders=host&X-Amz-Expires=259200&X-Amz-Signature=3a81523b5a95c43d38f816358159f3dcd54a4379d6f773efa3358afa11bd22e1
+                    [phone] => +79615365685
+                )
+
+            [status] => 30
+            [type] => 10
+            [channel] => Array
+                (
+                    [id] => IQDd4zqfZtqeIfZgg7FCxil6lomiGe7OP4WpE6jFQt1pspX2ipLh6ivB_-msgWW9
+                    [name] => WhatsApp 3041
+                    [type] => whatsapp_teletype
+                )
+
+            [provider] => 10
+            [isItClient] => 1
+            [seen] => 
+            [createdAt] => Array
+                (
+                    [date] => 2024-12-17T13:11:38+00:00
+                    [timezone] => UTC
+                )
+
+            [sentAt] => Array
+                (
+                    [date] => 2024-12-17T13:11:38+00:00
+                    [timezone] => UTC
+                )
+
+            [isGroupChat] => 
+        )
+
+)
+
+------------------------
+
+------------------------
+2024.12.17 16:11:40
+incoming_REQUEST
+Array
+(
+    [id] => cnMA2sXwfCKYk9QOxjwj3G9YAATNcgm_PLaNl9W7SoDp1WlPB_zzF1dYpHU_5P8M
+    [client] => Array
+        (
+            [id] => QcnjCmeKfomk5UPtkbSZDO4YiIR_csY282lNjblBlSzlJPGu-MqbWyjm8Ems-lBa
+            [name] => Фаддей
+            [avatar] => https://teletype-prod.storage.yandexcloud.net/prod/files/images/cache/People/Person16193501/2876b11185-1_200x200.png?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=wCTtioYhWPqwTMdDfJ-t%2F20241217%2Fru-central1%2Fs3%2Faws4_request&X-Amz-Date=20241217T131139Z&X-Amz-SignedHeaders=host&X-Amz-Expires=259200&X-Amz-Signature=3a81523b5a95c43d38f816358159f3dcd54a4379d6f773efa3358afa11bd22e1
+            [phone] => +79615365685
+        )
+
+    [channel] => Array
+        (
+            [id] => IQDd4zqfZtqeIfZgg7FCxil6lomiGe7OP4WpE6jFQt1pspX2ipLh6ivB_-msgWW9
+            [name] => WhatsApp 3041
+            [type] => whatsapp_teletype
+        )
+
+    [createdAt] => Array
+        (
+            [date] => 2024-12-17T13:11:39+00:00
+            [timezone] => UTC
+        )
+
+)
+
+------------------------
+
+------------------------
+2024.12.17 16:11:40
+incoming_API
+
+------------------------
+
+------------------------
+2024.12.17 16:11:40
+incoming_API
+Array
+(
+    [success] => 1
+    [data] => Array
+        (
+            [id] => QcnjCmeKfomk5UPtkbSZDO4YiIR_csY282lNjblBlSzlJPGu-MqbWyjm8Ems-lBa
+            [isOnline] => 
+            [lastOnlineAt] => 2024-12-17T13:11:39+00:00
+            [phoneIsLocked] => 1
+            [emailIsLocked] => 
+            [banned] => 
+            [averageRate] => 
+            [firstMessageAt] => 2024-12-17T13:11:39+00:00
+            [lastMessageAt] => 2024-12-17T13:11:39+00:00
+            [vk] => 
+            [responsibleClient] => 
+            [tags] => Array
+                (
+                )
+
+            [instagram] => 
+            [telegram] => 
+            [telegram_bot] => 
+            [amo] => 
+            [info] => Array
+                (
+                    [utmSource] => 
+                    [utmMedium] => 
+                    [utmCampaign] => 
+                    [utmTerm] => 
+                    [utmContent] => 
+                    [referrerUrl] => 
+                    [roistatVisit] => 
+                    [additionalPayload] => 
+                )
+
+            [crmLinks] => Array
+                (
+                )
+
+            [customFields] => Array
+                (
+                )
+
+            [name] => Фаддей
+            [avatar] => https://teletype-prod.storage.yandexcloud.net/prod/files/images/cache/People/Person16193501/2876b11185-1_200x200.png?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=wCTtioYhWPqwTMdDfJ-t%2F20241217%2Fru-central1%2Fs3%2Faws4_request&X-Amz-Date=20241217T131139Z&X-Amz-SignedHeaders=host&X-Amz-Expires=259200&X-Amz-Signature=3a81523b5a95c43d38f816358159f3dcd54a4379d6f773efa3358afa11bd22e1
+            [avatarOriginal] => https://teletype-prod.storage.yandexcloud.net/prod/files/images/cache/People/Person16193501/2876b11185-1.png?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=wCTtioYhWPqwTMdDfJ-t%2F20241217%2Fru-central1%2Fs3%2Faws4_request&X-Amz-Date=20241217T131140Z&X-Amz-SignedHeaders=host&X-Amz-Expires=259200&X-Amz-Signature=74de331be38c1d8224b7eafe02351594e6f6537353b72b9a57af99513f7d1e1f
+            [color] => Purple
+            [animal] => Crocodile
+            [phone] => +79615365685
+            [email] => 
+            [location] => 
+            [language] => 
+            [timezone] => 
+            [userAgent] => 
+            [userAgentVersion] => 
+            [devicePlatform] => 
+            [devicePlatformVersion] => 
+            [date] => 
+            [gender] => 2
+            [device] => 
+            [ip] => 
+            [notes] => Array
+                (
+                )
+
+            [pagesHistory] => Array
+                (
+                )
+
+            [appealsHistory] => Array
+                (
+                    [0] => Array
+                        (
+                            [id] => cnMA2sXwfCKYk9QOxjwj3G9YAATNcgm_PLaNl9W7SoDp1WlPB_zzF1dYpHU_5P8M
+                            [lastMessageAt] => 2024-12-17T13:11:39+00:00
+                            [channelType] => whatsapp_teletype
+                            [channelName] => WhatsApp 3041
+                        )
+
+                )
+
+        )
+
+    [errors] => Array
+        (
+        )
+
+    [errorsType] => 
+)
+
+------------------------
+
+------------------------
+2024.12.18 13:09:44
+incoming_TEST
+Array
+(
+    [name] => new message
+    [payload] => {"message":{"id":"c2pu_76Sfx6R28fckPhoZCnkCzEzWx-yprOc4-RlzbTbnU54h-k6Do0jO_6tWplj","dialogId":"Wa5rUNCVS3PGuchjM-1FiC0YZeVeoxu6fdmXyXjA0J3I5PmFMvniov85hzpfYd3w","sessionId":"3ZDIkxZ4AWMKCgBXJsdqNLs-9NNk7JEeS-sxPwNGMRC4pCzCMCt_1e_POJEQR6VI","text":"\u0417\u0434\u0440\u0430\u0432\u0441\u0442\u0432\u0443\u0439\u0442\u0435! \u041e\u0442\u043f\u0440\u0430\u0432\u044c\u0442\u0435 \u044d\u0442\u043e \u0441\u043e\u043e\u0431\u0449\u0435\u043d\u0438\u0435 \u0438 \u044f \u0441\u0440\u0430\u0437\u0443 \u043f\u0440\u0438\u0448\u043b\u044e \u0446\u0435\u043d\u044b \u043d\u0430 \u0434\u0435\u0437\u0438\u043d\u0441\u0435\u043a\u0446\u0438\u044e \u0442\u0430\u0440\u0430\u043a\u0430\u043d\u043e\u0432 \u0438 \u043a\u043b\u043e\u043f\u043e\u0432. \u041a\u043e\u0434 \u043d\u0430 \u0441\u043a\u0438\u0434\u043a\u0443 - 147207","attachments":[],"operator":null,"client":{"id":"8uRMxqweEPTnTmwuNbpOmxf7G6bUd3sDhx2VQrL2IdvyuuImoJUTT4fF1hqbXHJH","name":"\u0410\u043b\u0435\u043a\u0441\u0435\u0439 \u041a\u043e\u043d\u043d\u043e\u0432","avatar":"https:\/\/teletype-prod.storage.yandexcloud.net\/prod\/files\/images\/cache\/People\/Person16197516\/2bd709ba9c-1_200x200.png?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=wCTtioYhWPqwTMdDfJ-t%2F20241218%2Fru-central1%2Fs3%2Faws4_request&X-Amz-Date=20241218T082539Z&X-Amz-SignedHeaders=host&X-Amz-Expires=259200&X-Amz-Signature=05e634335eea78056c6ef05bb165dc8f48c6878be5a3f7dcf6f411e4b8b5f153","phone":"+79521716699"},"status":30,"type":10,"channel":{"id":"IQDd4zqfZtqeIfZgg7FCxil6lomiGe7OP4WpE6jFQt1pspX2ipLh6ivB_-msgWW9","name":"WhatsApp 3041","type":"whatsapp_teletype"},"provider":10,"isItClient":true,"seen":null,"createdAt":{"date":"2024-12-18T10:09:42+00:00","timezone":"UTC"},"sentAt":{"date":"2024-12-18T10:09:42+00:00","timezone":"UTC"},"isGroupChat":false}}
+)
+
+------------------------
+
+------------------------
+2024.12.18 13:09:44
+incoming_REQUEST
+Array
+(
+    [message] => Array
+        (
+            [id] => c2pu_76Sfx6R28fckPhoZCnkCzEzWx-yprOc4-RlzbTbnU54h-k6Do0jO_6tWplj
+            [dialogId] => Wa5rUNCVS3PGuchjM-1FiC0YZeVeoxu6fdmXyXjA0J3I5PmFMvniov85hzpfYd3w
+            [sessionId] => 3ZDIkxZ4AWMKCgBXJsdqNLs-9NNk7JEeS-sxPwNGMRC4pCzCMCt_1e_POJEQR6VI
+            [text] => Здравствуйте! Отправьте это сообщение и я сразу пришлю цены на дезинсекцию тараканов и клопов. Код на скидку - 147207
+            [attachments] => Array
+                (
+                )
+
+            [operator] => 
+            [client] => Array
+                (
+                    [id] => 8uRMxqweEPTnTmwuNbpOmxf7G6bUd3sDhx2VQrL2IdvyuuImoJUTT4fF1hqbXHJH
+                    [name] => Алексей Коннов
+                    [avatar] => https://teletype-prod.storage.yandexcloud.net/prod/files/images/cache/People/Person16197516/2bd709ba9c-1_200x200.png?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=wCTtioYhWPqwTMdDfJ-t%2F20241218%2Fru-central1%2Fs3%2Faws4_request&X-Amz-Date=20241218T082539Z&X-Amz-SignedHeaders=host&X-Amz-Expires=259200&X-Amz-Signature=05e634335eea78056c6ef05bb165dc8f48c6878be5a3f7dcf6f411e4b8b5f153
+                    [phone] => +79521716699
+                )
+
+            [status] => 30
+            [type] => 10
+            [channel] => Array
+                (
+                    [id] => IQDd4zqfZtqeIfZgg7FCxil6lomiGe7OP4WpE6jFQt1pspX2ipLh6ivB_-msgWW9
+                    [name] => WhatsApp 3041
+                    [type] => whatsapp_teletype
+                )
+
+            [provider] => 10
+            [isItClient] => 1
+            [seen] => 
+            [createdAt] => Array
+                (
+                    [date] => 2024-12-18T10:09:42+00:00
+                    [timezone] => UTC
+                )
+
+            [sentAt] => Array
+                (
+                    [date] => 2024-12-18T10:09:42+00:00
+                    [timezone] => UTC
+                )
+
+            [isGroupChat] => 
+        )
+
+)
+
+------------------------
+
+------------------------
+2024.12.18 13:09:44
+incoming_r
+79521716699
+------------------------
+
+------------------------
+2024.12.18 13:09:44
+incoming_r
+Здравствуйте! Отправьте это сообщение и я сразу пришлю цены на дезинсекцию тараканов и клопов. Код на скидку - 147207
+------------------------
